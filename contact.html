@@ -1,0 +1,92 @@
+<!-- ==========================================
+   Dhiraj Travel Website 
+   Dhiraj Subedi- 1848569
+========================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- UTF-8 allows normal text, symbols and emojis to display correctly -->
+    <meta charset="UTF-8">
+
+    <!-- This makes the page responsive on phones, tablets and desktops -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown on the browser tab -->
+    <title>Dhiraj Travel - Contact</title>
+
+    <!-- External CSS file controls the design of all pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header contains the main navigation menu -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logo links back to the home page -->
+        <a href="index.html" class="logo">🌍 Dhiraj Travel</a>
+
+        <!-- This button appears on mobile. It calls toggleMenu() in JavaScript -->
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <!-- Navigation links connect all pages together so users do not need the browser back button -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="about.html" >About</a></li>
+            <li><a href="destinations.html" >Destinations</a></li>
+            <li><a href="gallery.html" >Gallery</a></li>
+            <li><a href="blog.html" >Blog</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section class="page-title">
+    <h1>Contact Me</h1>
+</section>
+
+<section class="section contact-section">
+
+    <!-- Contact form uses JavaScript validation before opening Gmail -->
+    <form class="contact-form" onsubmit="sendEmail(event)">
+        <h2>Send a Message</h2>
+
+        <!-- Name input stores visitor name -->
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name">
+
+        <!-- Email input is checked by JavaScript email pattern -->
+        <label for="email">Email Address</label>
+        <input type="text" id="email" placeholder="example@email.com">
+
+        <!-- Message textarea stores user message -->
+        <label for="message">Message</label>
+        <textarea id="message" rows="6" placeholder="Write your message"></textarea>
+
+        <!-- Submit button runs sendEmail(event) -->
+        <button type="submit">Open Gmail</button>
+
+        <!-- JavaScript displays success or error message here -->
+        <p id="result"></p>
+
+        <!-- Social profile links -->
+        <div class="social-links">
+            <h3>Connect With Me</h3>
+            <a href="https://github.com/Dhiraj1424" target="_blank">GitHub</a>
+            <a href="https://www.instagram.com/dhiraj.subedi/" target="_blank">Instagram</a>
+        </div>
+    </form>
+</section>
+
+
+<!-- Footer appears at the bottom of every page -->
+<footer>
+    <p>© 2026 Dhiraj Subedi | Travel Website</p>
+</footer>
+
+<!-- External JavaScript file controls menu, blog, gallery and contact form -->
+<script src="script.js"></script>
+</body>
+</html>

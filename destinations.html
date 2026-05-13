@@ -1,0 +1,105 @@
+<!-- ==========================================
+   Dhiraj Travel Website 
+   Dhiraj Subedi- 1848569
+========================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- UTF-8 allows normal text, symbols and emojis to display correctly -->
+    <meta charset="UTF-8">
+
+    <!-- This makes the page responsive on phones, tablets and desktops -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown on the browser tab -->
+    <title>Dhiraj Travel - Destinations</title>
+
+    <!-- External CSS file controls the design of all pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header contains the main navigation menu -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logo links back to the home page -->
+        <a href="index.html" class="logo">🌍 Dhiraj Travel</a>
+
+        <!-- This button appears on mobile. It calls toggleMenu() in JavaScript -->
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <!-- Navigation links connect all pages together so users do not need the browser back button -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="about.html" >About</a></li>
+            <li><a href="destinations.html" class="active">Destinations</a></li>
+            <li><a href="gallery.html" >Gallery</a></li>
+            <li><a href="blog.html" >Blog</a></li>
+            <li><a href="contact.html" >Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section class="page-title">
+    <h1>Destinations</h1>
+</section>
+
+<!-- Table displays travel information in a structured way -->
+<section class="section">
+    <h2>Places I Have Visited</h2>
+
+    <!-- table-box allows horizontal scrolling on small screens -->
+    <div class="table-box">
+        <table>
+            <tr>
+                <th>Country</th>
+                <th>City</th>
+                <th>Experience</th>
+                <th>Year</th>
+            </tr>
+            <tr>
+                <td>Australia</td>
+                <td>Melbourne</td>
+                <td>City life, beaches, food and culture</td>
+                <td>2024</td>
+            </tr>
+            <tr>
+                <td>Nepal</td>
+                <td>Kathmandu</td>
+                <td>Heritage sites, temples and local food</td>
+                <td>2022</td>
+            </tr>
+            <tr>
+                <td>Australia</td>
+                <td>Sydney</td>
+                <td>Harbour views, city walk and photography</td>
+                <td>2025</td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- Future destination cards add visual content -->
+<section class="section light">
+    <h2>Future Destinations</h2>
+    <div class="cards">
+        <div class="card">🇯🇵 Japan</div>
+        <div class="card">🇫🇷 France</div>
+        <div class="card">🇮🇹 Italy</div>
+        <div class="card">🇳🇿 New Zealand</div>
+    </div>
+</section>
+
+
+<!-- Footer appears at the bottom of every page -->
+<footer>
+    <p>© 2026 Dhiraj Subedi | Travel Website</p>
+</footer>
+
+<!-- External JavaScript file controls menu, blog, gallery and contact form -->
+<script src="script.js"></script>
+</body>
+</html>

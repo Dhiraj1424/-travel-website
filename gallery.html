@@ -1,0 +1,97 @@
+<!-- ==========================================
+   Dhiraj Travel Website 
+   Dhiraj Subedi- 1848569
+========================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- UTF-8 allows normal text, symbols and emojis to display correctly -->
+    <meta charset="UTF-8">
+
+    <!-- This makes the page responsive on phones, tablets and desktops -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown on the browser tab -->
+    <title>Dhiraj Travel - Gallery</title>
+
+    <!-- style.css is a css link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header has the main navigation menu -->
+<header>
+    <!-- <nav> for navigation menu <nav> starting the navigation-->
+
+    <nav class="navbar">
+
+        <!-- Logo links back to the home page -->
+        <a href="index.html" class="logo">🌍 Dhiraj Travel</a>
+
+        <!-- This button appears on mobile. It calls toggleMenu() in JavaScript -->
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        <!-- Navigation links connect all pages together so users do not need the browser back button -->
+        <ul class="nav-links" id="navLinks">
+            <!-- href is Hypertext Reference it tells to open index.html file -->
+            <!-- li create a list inside the navigation menu -->
+
+            <li><a href="index.html" >Home</a></li>
+            <!-- open the about.html file-->
+            <li><a href="about.html" >About</a></li>
+            <!-- open the destinations.html file-->
+
+            <li><a href="destinations.html" >Destinations</a></li>
+            <!-- open the gallery.html file-->
+            <!--class="active" means css is using -->
+
+
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <!-- open the blog.html file-->
+
+            <li><a href="blog.html" >Blog</a></li>
+            <!-- open the contact.html file-->
+
+            <li><a href="contact.html" >Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<section class="page-title">
+    <h1>Travel Gallery</h1>
+</section>
+
+<section class="section">
+    <h2>Photo Memories</h2>
+    <p class="center">Click any image to view it larger.</p>
+
+    <!-- Image gallery uses JavaScript openImage() when a picture is clicked -->
+    <div class="gallery">
+                <!--  for all images i used this websit https://www.pexels.com/search/nature/ --> 
+
+        <img onclick="openImage(this.src)" src="assets/gallery-1.jpg" alt="Beach travel">
+        <img onclick="openImage(this.src)" src="assets/gallery-2.jpg" alt="Mountain travel">
+        <img onclick="openImage(this.src)" src="assets/gallery-3.jpg" alt="City travel">
+        <img onclick="openImage(this.src)" src="assets/gallery-4.jpg" alt="Road trip">
+        <img onclick="openImage(this.src)" src="assets/gallery-5.jpg" alt="Food travel">
+        <img onclick="openImage(this.src)" src="assets/gallery-6.jpg" alt="Nature travel">
+    </div>
+</section>
+
+<!-- Modal popup stays hidden until a gallery image is clicked -->
+<div id="imageModal" class="modal" onclick="closeImage()">
+    <span class="close">&times;</span>
+    <img id="modalImage" alt="Large image preview">
+</div>
+
+
+<!-- Footer appears at the bottom of every page -->
+<footer>
+    <p>© 2026 Dhiraj Subedi | Travel Website</p>
+</footer>
+
+<!-- External JavaScript file controls menu, blog, gallery and contact form -->
+<script src="script.js"></script>
+</body>
+</html>

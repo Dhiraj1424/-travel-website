@@ -1,0 +1,176 @@
+<!-- ==========================================
+   Dhiraj Travel Website 
+   Dhiraj Subedi- 1848569
+========================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- UTF-8 allows normal text, symbols and emojis to display correctly -->
+    <meta charset="UTF-8">
+
+    <!-- This makes the page responsive on phones, tablets and desktops -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown on the browser tab -->
+    <title>Dhiraj Travel - Blog</title>
+
+    <!-- External CSS file controls the design of all pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header contains the main navigation menu -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logo links back to the home page -->
+        <a href="index.html" class="logo">🌍 Dhiraj Travel</a>
+
+        <!-- This button appears on mobile. It calls toggleMenu() in JavaScript -->
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <!-- Navigation links connect all pages together -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html" class="active">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-title">
+    <h1>Travel Blog</h1>
+</section>
+
+<section class="section">
+    <h2>Latest Travel Stories</h2>
+
+    <div class="blog-grid">
+
+        <!-- Blog post 1 -->
+        <article class="blog-card blog-post">
+            <img src="assets/blog-melbourne.jpg" alt="Melbourne blog image">
+            <div class="blog-content">
+                <h3>My Melbourne Experience</h3>
+                <p>Melbourne is a beautiful multicultural city with food, beaches and modern city life.</p>
+                <button onclick="toggleBlog('post1', this)">Read More</button>
+
+                <div id="post1" class="full-blog">
+                    <p>
+                        My Melbourne experience has been special because the city is full of different cultures,
+                        foods and lifestyles. I enjoy visiting city areas, parks, beaches and local restaurants.
+                        Melbourne also gives me opportunities to meet people from different backgrounds.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Blog post 2 -->
+        <article class="blog-card blog-post">
+            <img src="assets/blog-mountain.jpg" alt="Mountain blog image">
+            <div class="blog-content">
+                <h3>Why I Love Mountain Trips</h3>
+                <p>Mountain trips are peaceful, refreshing and perfect for enjoying natural beauty.</p>
+                <button onclick="toggleBlog('post2', this)">Read More</button>
+
+                <div id="post2" class="full-blog">
+                    <p>
+                        I love mountain trips because they help me relax and feel connected with nature.
+                        Mountains are calm and beautiful, and they give a break from busy city life.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Blog post 3 -->
+        <article class="blog-card blog-post">
+            <img src="assets/blog-food.jpg" alt="Food culture blog image">
+            <div class="blog-content">
+                <h3>Food and Culture</h3>
+                <p>Trying local food is one of the best ways to understand a new place and its people.</p>
+                <button onclick="toggleBlog('post3', this)">Read More</button>
+
+                <div id="post3" class="full-blog">
+                    <p>
+                        Food is an important part of travel because every culture has different tastes,
+                        traditions and cooking styles. Local food helps me understand people and their lifestyle.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Blog post 4 -->
+        <article class="blog-card blog-post">
+            <img src="assets/blog-beach.jpg" alt="Beach blog image">
+            <div class="blog-content">
+                <h3>Beach Holiday Memories</h3>
+                <p>Beach holidays are relaxing because they include sea views, fresh air and peaceful sunsets.</p>
+                <button onclick="toggleBlog('post4', this)">Read More</button>
+
+                <div id="post4" class="full-blog">
+                    <p>
+                        Beach holidays help me feel calm. Walking near the water, watching sunsets,
+                        and listening to waves makes travel more enjoyable and memorable.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Blog post 5 -->
+        <article class="blog-card blog-post">
+            <img src="assets/blog-city.jpg" alt="City walk blog image">
+            <div class="blog-content">
+                <h3>City Walk Adventures</h3>
+                <p>Walking around a new city helps me discover hidden places and local lifestyle.</p>
+                <button onclick="toggleBlog('post5', this)">Read More</button>
+
+                <div id="post5" class="full-blog">
+                    <p>
+                        City walking is one of the easiest ways to explore a place. It helps me notice
+                        street art, local shops, buildings and people’s daily routines.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+        <!-- Blog post 6 -->
+        <article class="blog-card blog-post">
+            <img src="assets/blog-melbourne.jpg" alt="Melbourne blog image">
+            <div class="blog-content">
+
+                <h3>Travel Photography</h3>
+                <p>Photography helps me save memories and share my travel experiences with others.</p>
+                <button onclick="toggleBlog('post6', this)">Read More</button>
+
+                <div id="post6" class="full-blog">
+                    <p>
+                        I like taking travel photos because they keep memories alive. A good photo can
+                        remind me of the place, people, weather, food and emotions of that moment.
+                    </p>
+                </div>
+            </div>
+        </article>
+
+    </div>
+
+    <!-- Pagination buttons move through multiple blog pages -->
+    <div class="pagination">
+        <button id="prevBtn" onclick="changeBlogPage(-1)">Previous</button>
+        <span id="pageNumber">Page 1</span>
+        <button id="nextBtn" onclick="changeBlogPage(1)">Next</button>
+    </div>
+</section>
+
+<!-- Footer appears at the bottom of every page -->
+<footer>
+    <p>© 2026 Dhiraj Subedi | Travel Website</p>
+</footer>
+
+<!-- External JavaScript file controls menu, blog, gallery and contact form -->
+<script src="script.js"></script>
+</body>
+</html>

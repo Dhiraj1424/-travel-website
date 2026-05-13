@@ -1,277 +1,550 @@
+/* ==========================================
+   Dhiraj Travel Website 
+========================================== */
+
+
+/* Universal selector removes default browser spacing from all elements */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    margin: 0; /* margin removes all default outside spacing from every element */
+    padding: 0; /* padding removes all default inside spacing from every element */
+    box-sizing: border-box; /* Keeps width calculation easier by including padding and border */
     font-family: Arial, sans-serif;
 }
 
+
+/* Main body styling used on every page */
 body {
-    background: #f4fbff;
-    color: #222;
-    line-height: 1.6;
+    background: #f4fbff; /* background color changes the color of background */
+    color: #222; /* color changes the color of text */
+    line-height: 1.6; /* Improves paragraph spacing */
 }
 
+
+/* Header stays at the top when users scroll */
 header {
-    background: #0077b6;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
+    background: #0077b6; /* background color changes the color of header background */
+    position: sticky; /* position sticky makes the header stick at the top of the screen when the user scrolls */
+    top: 0; /* top 0 makes the header sit at the very top of the screen */
+    z-index: 1000; /* Keeps navbar above other content */
 }
 
+
+/* Navbar uses flexbox to place logo left and links right */
 .navbar {
     max-width: 1100px;
-    margin: auto;
-    padding: 15px 20px;
-    display: flex;
+    margin: auto; /* margin auto adds equal outside space on left and right to center the navbar on the page */
+    padding: 15px 20px; /* padding adds 15px inside space on top and bottom and 20px on left and right */
+
+    display: flex;     /* flex shows links in one row */
+
     justify-content: space-between;
     align-items: center;
+    min-height: 70px; /* min-height sets the minimum height of the navbar to 70px */
 }
 
+
+/* Logo design */
 .logo {
-    color: white;
+    color: white; /* color changes the color of logo text */
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
 }
 
+
+/* Navigation link container */
 .nav-links {
-    display: flex;
-    list-style: none;
-    gap: 20px;
+    display: flex; /* Shows links in one row on desktop */
+    list-style: none; /* Removes bullet points */
+    gap: 20px;     /* gap is a property that adds spacing between items */
+
 }
 
+
+/* Individual navigation links */
 .nav-links a {
-    color: white;
+    color: white; /* color changes the color of nav link text */
     text-decoration: none;
     font-weight: bold;
 }
 
-.nav-links a:hover {
-    color: #caf0f8;
+
+/* Hover and active effects show which page user is on */
+.nav-links a:hover,
+.nav-links a.active {
+    color: #caf0f8; /* color changes the color of hovered or active link text */
+    border-bottom: 2px solid #caf0f8; /* border-bottom color changes the color of the underline */
 }
 
+
+/* Mobile menu button is hidden on desktop */
 .menu-btn {
     display: none;
-    background: none;
-    color: white;
+    background: none; /* background color is set to none so the button has no background */
+    color: white; /* color changes the color of menu button icon */
     border: none;
     font-size: 28px;
-    cursor: pointer;
+    cursor: pointer; /* cursor pointer changes the mouse to a hand icon when hovering over the button */
 }
 
+
+/* Hero section for home page */
 .hero {
-    min-height: 80vh;
-    background: linear-gradient(rgba(0, 119, 182, 0.65), rgba(0, 119, 182, 0.65)), url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1400") center/cover;
+    min-height: 80vh; /* min-height makes the hero section at least 80% of the screen height */
+    background: linear-gradient(rgba(0, 119, 182, 0.75), rgba(0, 119, 182, 0.75)), url("assets/home-travel.jpg") center/cover; /* background color changes the color of the gradient overlay placed on top of the image */
     display: flex;
-    align-items: center;
     justify-content: center;
+    align-items: center;
+    color: white; /* color changes the color of hero text */
     text-align: center;
-    color: white;
-    padding: 30px;
+    padding: 30px; /* padding adds 30px inside space on all sides so the text does not touch the edges */
 }
 
+
+/* Hero text container */
 .hero-content {
     max-width: 750px;
 }
 
+
+/* Main heading on homepage */
 .hero h1 {
     font-size: 48px;
-    margin-bottom: 15px;
+    margin-bottom: 15px; /* margin-bottom adds 15px outside space below the heading to separate it from the text below */
 }
 
+
+/* Common button styling */
 .btn,
-.contact-form button {
+.contact-form button,
+.blog-card button,
+.pagination button {
     display: inline-block;
-    margin-top: 20px;
-    background: #023e8a;
-    color: white;
-    padding: 12px 25px;
+    margin-top: 20px; /* margin-top adds 20px outside space above the button to separate it from the content above */
+    background: #023e8a; /* background color changes the color of button background */
+    color: white; /* color changes the color of button text */
+    padding: 12px 25px; /* padding adds 12px inside space on top and bottom and 25px on left and right to make the button bigger */
     border: none;
     border-radius: 8px;
     text-decoration: none;
-    cursor: pointer;
+    cursor: pointer; /* cursor pointer changes the mouse to a hand icon when hovering over the button */
     font-weight: bold;
 }
 
+
+/* Button hover effect gives visual feedback */
 .btn:hover,
-.contact-form button:hover {
-    background: #03045e;
+.contact-form button:hover,
+.blog-card button:hover,
+.pagination button:hover {
+    background: #03045e; /* background color changes the color of button background on hover */
 }
 
+
+/* Common section spacing */
 .section {
     max-width: 1100px;
-    margin: auto;
-    padding: 60px 20px;
+    margin: auto; /* margin auto adds equal outside space on left and right to center the section on the page */
+    padding: 60px 20px; /* padding adds 60px inside space on top and bottom and 20px on left and right */
 }
 
+
+/* Section headings */
 .section h2 {
     text-align: center;
-    margin-bottom: 30px;
-    color: #023e8a;
+    margin-bottom: 30px; /* margin-bottom adds 30px outside space below the heading to separate it from the content below */
+    color: #023e8a; /* color changes the color of section heading text */
 }
 
+
+/* Light section background used to separate content */
 .light {
-    background: #e6f7ff;
+    background: #e6f7ff; /* background color changes the color of section background */
     max-width: 100%;
 }
 
+
+/* Keeps light section inner content aligned with website width */
 .light > * {
     max-width: 1100px;
-    margin-left: auto;
-    margin-right: auto;
+    margin-left: auto; /* margin-left auto pushes the content away from the left to help center it */
+    margin-right: auto; /* margin-right auto pushes the content away from the right to help center it */
 }
 
+
+/* Page title banner used on inner pages */
+.page-title {
+    background: #0096c7; /* background color changes the color of page title banner background */
+    color: white; /* color changes the color of page title text */
+    text-align: center;
+    padding: 70px 20px; /* padding adds 70px inside space on top and bottom and 20px on left and right to make the banner tall */
+}
+
+
+/* Page title heading */
+.page-title h1 {
+    font-size: 42px;
+}
+
+
+/* Card grid used on home and destination pages */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Four columns on desktop */
+    gap: 18px;
+}
+
+
+/* General card design */
+.card,
+.blog-card {
+    background: white; /* background color changes the color of card background */
+    padding: 25px; /* padding adds 25px inside space on all sides so the card content does not touch the edges */
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.09); /* box-shadow color changes the color of card shadow */
+    font-weight: bold;
+}
+
+
+/* Feature and about boxes use flexbox for image and text side-by-side */
+.feature-box,
 .about-box {
     display: flex;
     gap: 30px;
     align-items: center;
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    background: white; /* background color changes the color of box background */
+    border-radius: 14px;
+    padding: 25px; /* padding adds 25px inside space on all sides so the box content does not touch the edges */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.09); /* box-shadow color changes the color of box shadow */
 }
 
+
+/* Images inside feature and about sections */
+.feature-box img,
 .about-box img {
-    width: 220px;
-    border-radius: 12px;
+
+    width: 30%;
+
+    max-width: 250px;
+
+    border-radius: 14px;
 }
 
-.cards {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 20px;
+
+/* Ordered list for travel goals */
+.goals {
+    max-width: 700px;
+    background: white; /* background color changes the color of goals list box background */
+    padding: 30px 50px; /* padding adds 30px inside space on top and bottom and 50px on left and right */
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.09); /* box-shadow color changes the color of goals box shadow */
 }
 
-.card {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
-    font-weight: bold;
-}
 
+/* Allows table to scroll horizontally on mobile if needed */
 .table-box {
     overflow-x: auto;
 }
 
+
+/* Destination table styling */
 table {
     width: 100%;
     border-collapse: collapse;
-    background: white;
+    background: white; /* background color changes the color of table background */
 }
 
+
+/* Table cells */
 th, td {
-    border: 1px solid #90e0ef;
-    padding: 15px;
+    border: 1px solid #90e0ef; /* border color changes the color of table cell borders */
+    padding: 15px; /* padding adds 15px inside space on all sides so the table text does not touch the borders */
     text-align: center;
 }
 
+
+/* Table heading */
 th {
-    background: #0077b6;
-    color: white;
+    background: #0077b6; /* background color changes the color of table header background */
+    color: white; /* color changes the color of table header text */
 }
 
+
+/* Center paragraph text */
+.center {
+    text-align: center;
+    margin-bottom: 25px; /* margin-bottom adds 25px outside space below the paragraph to separate it from the content below */
+}
+
+
+/* Gallery grid */
 .gallery {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    grid-template-columns: repeat(3, 1fr); /* Three images per row on desktop */
+    gap: 18px;
 }
 
+
+/* Gallery images */
 .gallery img {
     width: 100%;
-    height: 230px;
+    height: 230px; /* height sets every gallery image to exactly 230px tall so they all look the same size */
     object-fit: cover;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+    border-radius: 14px;
+    cursor: pointer; /* cursor pointer changes the mouse to a hand icon when hovering over a gallery image */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.12); /* box-shadow color changes the color of image shadow */
 }
 
-.goals {
-    max-width: 500px;
-    margin: auto;
-    background: white;
-    padding: 30px 50px;
-    border-radius: 12px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+/* Popup modal starts hidden */
+.modal {
+    display: none;
+    position: fixed; /* position fixed keeps the modal covering the full screen even when the user scrolls */
+    z-index: 2000;
+    left: 0; /* left 0 pushes the modal all the way to the left edge of the screen */
+    top: 0; /* top 0 pushes the modal all the way to the top edge of the screen */
+    width: 100%;
+    height: 100%; /* height 100% makes the modal cover the full height of the screen */
+    padding: 40px; /* padding adds 40px inside space on all sides so the image inside does not touch the screen edges */
+    background: rgba(0,0,0,0.85); /* background color changes the color of modal overlay */
 }
 
+
+/* Large image shown in modal */
+.modal img {
+    display: block;
+    max-width: 90%;
+    max-height: 85%;
+    margin: 40px auto; /* margin 40px auto adds 40px outside space on top and bottom and centers the image left and right */
+    border-radius: 12px;
+}
+
+
+/* Close symbol in modal */
+.close {
+    color: white; /* color changes the color of close button */
+    font-size: 40px;
+    position: absolute; /* position absolute places the close button exactly where top and right tell it to go inside the modal */
+    top: 20px; /* top 20px places the close button 20px from the top of the modal */
+    right: 35px;
+    cursor: pointer; /* cursor pointer changes the mouse to a hand icon when hovering over the close button */
+}
+
+
+/* Blog grid layout */
+.blog-grid {
+
+    /* Uses CSS Grid layout for blog cards */
+    display: grid;
+
+    /* Automatically creates responsive columns.
+       Each blog card stays minimum 280px wide
+       and adjusts depending on screen size */
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+
+    /* Adds spacing between blog cards */
+    gap: 18px;
+}
+
+/* Blog card spacing is removed so image fits top cleanly */
+.blog-card {
+    overflow: hidden;
+    padding: 0; /* padding 0 removes all inside space from the blog card so the image fits flush to the top */
+    text-align: left;
+    font-weight: normal;
+}
+
+
+/* Blog images */
+.blog-card img {
+    width: 100%;
+    height: 210px; /* height sets every blog card image to exactly 210px tall so they all look the same size */
+    object-fit: cover;
+    display: block;
+}
+
+
+/* Blog text area */
+.blog-content {
+    padding: 22px; /* padding adds 22px inside space on all sides so the blog text does not touch the card edges */
+}
+
+
+/* Blog title colour */
+.blog-content h3 {
+    color: #023e8a; /* color changes the color of blog card title text */
+    margin-bottom: 12px; /* margin-bottom adds 12px outside space below the title to separate it from the paragraph below */
+}
+
+
+/* Full blog is hidden first and JavaScript displays it */
+.full-blog {
+    display: none;
+    margin-top: 15px; /* margin-top adds 15px outside space above the expanded blog to separate it from the content above */
+    padding: 15px; /* padding adds 15px inside space on all sides so the expanded blog text does not touch the edges */
+    background: #e6f7ff; /* background color changes the color of expanded blog text area background */
+    border-left: 4px solid #0077b6; /* border-left color changes the color of the left accent stripe */
+    border-radius: 8px;
+}
+
+
+/* Pagination container */
+.pagination {
+    text-align: center;
+    margin-top: 35px; /* margin-top adds 35px outside space above the pagination to separate it from the blog cards above */
+}
+
+
+/* Page number text */
+#pageNumber {
+    font-weight: bold;
+    color: #023e8a; /* color changes the color of page number text */
+    margin: 0 10px; /* margin adds 0 outside space on top and bottom and 10px on left and right to space it from the buttons */
+}
+
+
+/* Contact page centers the form */
+.contact-section {
+    display: flex;
+    justify-content: center;
+}
+
+
+/* Contact form box */
 .contact-form {
-    background: white;
-    padding: 25px;
-    border-radius: 12px;
-    max-width: 600px;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    background: white; /* background color changes the color of contact form background */
+    padding: 28px; /* padding adds 28px inside space on all sides so the form content does not touch the edges */
+    border-radius: 14px;
+    width: 100%;
+    max-width: 620px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.09); /* box-shadow color changes the color of form shadow */
 }
 
+
+/* Contact labels */
 .contact-form label {
     display: block;
-    margin-top: 15px;
+    margin-top: 15px; /* margin-top adds 15px outside space above each label to separate it from the input field above */
     font-weight: bold;
 }
 
+
+/* Contact inputs and textarea */
 .contact-form input,
 .contact-form textarea {
     width: 100%;
-    padding: 12px;
-    margin-top: 6px;
-    border: 1px solid #90e0ef;
+    padding: 12px; /* padding adds 12px inside space on all sides so the typed text does not touch the input border */
+    margin-top: 6px; /* margin-top adds 6px outside space above the input to separate it from the label above */
+    border: 1px solid #90e0ef; /* border color changes the color of input field border */
     border-radius: 8px;
     font-size: 16px;
 }
 
+
+/* Result message shown by JavaScript */
 #result {
-    margin-top: 15px;
+    margin-top: 15px; /* margin-top adds 15px outside space above the result message to separate it from the button above */
     font-weight: bold;
 }
 
-.social {
+
+/* Social links section in contact form */
+.social-links {
+    margin-top: 25px; /* margin-top adds 25px outside space above the social links section to separate it from the form above */
     text-align: center;
-    margin-top: 25px;
+    border-top: 1px solid #90e0ef; /* border-top color changes the color of the divider line */
+    padding-top: 20px; /* padding-top adds 20px inside space above the social links content so it does not sit on the divider line */
 }
 
-.social a {
-    margin: 0 10px;
-    color: #023e8a;
+
+/* Social heading */
+.social-links h3 {
+    color: #023e8a; /* color changes the color of social links heading text */
+    margin-bottom: 12px; /* margin-bottom adds 12px outside space below the heading to separate it from the buttons below */
+}
+
+
+/* GitHub and Instagram links */
+.social-links a {
+    display: inline-block;
+    margin: 8px; /* margin adds 8px outside space on all sides of each social button to space them apart */
+    padding: 10px 18px; /* padding adds 10px inside space on top and bottom and 18px on left and right to make the button bigger */
+    background: #0077b6; /* background color changes the color of social link button background */
+    color: white; /* color changes the color of social link button text */
+    text-decoration: none;
+    border-radius: 8px;
     font-weight: bold;
 }
 
+
+/* Hover effect for social links */
+.social-links a:hover {
+    background: #023e8a; /* background color changes the color of social link button background on hover */
+}
+
+
+/* Footer styling */
 footer {
-    background: #023e8a;
-    color: white;
+    background: #023e8a; /* background color changes the color of footer background */
+    color: white; /* color changes the color of footer text */
     text-align: center;
-    padding: 25px;
+    padding: 25px; /* padding adds 25px inside space on all sides so the footer text does not touch the edges */
 }
+
+
+/* ==========================================
+   Responsive Design for Mobile Screens
+========================================== */
 
 @media (max-width: 768px) {
+
+    /* Shows the menu button on mobile */
     .menu-btn {
         display: block;
     }
 
+    /* Hides nav links until menu button is clicked */
     .nav-links {
         display: none;
         flex-direction: column;
-        background: #0077b6;
-        position: absolute;
-        top: 60px;
+        background: #0077b6; /* background color changes the color of mobile dropdown menu background */
+        position: absolute; /* position absolute places the dropdown menu exactly below the navbar using top */
+        top: 60px; /* top 60px places the dropdown menu 60px from the top so it appears just below the navbar */
         right: 0;
         width: 100%;
         text-align: center;
-        padding: 20px 0;
+        padding: 20px 0; /* padding adds 20px inside space on top and bottom and 0 on left and right */
     }
 
+    /* JavaScript adds this class to show menu */
     .nav-links.active {
         display: flex;
     }
 
-    .hero h1 {
-        font-size: 34px;
+    /* Smaller headings for mobile */
+    .hero h1,
+    .page-title h1 {
+        font-size: 32px;
     }
 
+    /* Changes all grids into one column on mobile */
+    .cards,
+    .gallery,
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* About and feature sections stack vertically on mobile */
+    .feature-box,
     .about-box {
         flex-direction: column;
         text-align: center;
     }
 
-    .cards,
-    .gallery {
-        grid-template-columns: 1fr;
+    /* Images become full width on mobile */
+    .feature-box img,
+    .about-box img {
+        width: 100%;
     }
 }
-

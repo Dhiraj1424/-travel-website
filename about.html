@@ -1,0 +1,86 @@
+<!-- ==========================================
+   Dhiraj Travel Website 
+   Dhiraj Subedi- 1848569
+========================================== -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- UTF-8 allows normal text, symbols and emojis to display correctly -->
+    <meta charset="UTF-8">
+
+    <!-- This makes the page responsive on phones, tablets and desktops -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Title shown on the browser tab -->
+    <title>Dhiraj Travel - About</title>
+
+    <!-- External CSS file controls the design of all pages -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- Header contains the main navigation menu -->
+<header>
+    <nav class="navbar">
+
+        <!-- Logo links back to the home page -->
+        <a href="index.html" class="logo">🌍 Dhiraj Travel</a>
+
+        <!-- This button appears on mobile. It calls toggleMenu() in JavaScript -->
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        <!-- Navigation links connect all pages together so users do not need the browser back button -->
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="about.html" class="active">About</a></li>
+            <li><a href="destinations.html" >Destinations</a></li>
+            <li><a href="gallery.html" >Gallery</a></li>
+            <li><a href="blog.html" >Blog</a></li>
+            <li><a href="contact.html" >Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+
+<!-- Page title area clearly shows what this page is about -->
+<section class="page-title">
+    <h1>About Me</h1>
+</section>
+
+<!-- About section contains image and personal introduction -->
+<section class="section about-box">
+    <img src="assets/about-profile.jpg" alt="Profile illustration">
+
+    <div>
+        <h2>Dhiraj Subedi</h2>
+        <p><b>Location:</b> Melbourne, Australia</p>
+        <p>
+            I am passionate about travelling and love exploring new places, cultures,
+            people and foods from around the world. This website is designed to present
+            my travel profile in a simple and interactive way.
+        </p>
+    </div>
+</section>
+
+<!-- Travel goals are listed separately to make the page meaningful -->
+<section class="section light">
+    <h2>Future Travel Goals</h2>
+    <ol class="goals">
+        <li>Visit Japan and explore food, culture and technology.</li>
+        <li>Travel across Australia and visit natural landmarks.</li>
+        <li>Explore Europe and learn about historical cities.</li>
+        <li>Improve travel photography and create better memories.</li>
+    </ol>
+</section>
+
+
+<!-- Footer appears at the bottom of every page -->
+<footer>
+    <p>© 2026 Dhiraj Subedi | Travel Website</p>
+</footer>
+
+<!-- External JavaScript file -->
+<script src="script.js"></script>
+</body>
+</html>
